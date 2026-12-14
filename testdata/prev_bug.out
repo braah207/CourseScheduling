@@ -1,0 +1,16 @@
+COUNT
+3 95
+Algorithms 540 600 40
+Networks 610 680 35
+Compilers 700 760 20
+ROOMS
+2
+1 Algorithms 540 600 40
+1 Networks 610 680 35
+2 Databases 570 630 15
+2 Compilers 700 760 20
+ENROLLMENTS
+3 95
+Algorithms 540 600 40
+Networks 610 680 35
+Compilers 700 760 20

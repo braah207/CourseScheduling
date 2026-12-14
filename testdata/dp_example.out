@@ -1,0 +1,16 @@
+COUNT
+3 60
+Calculus 480 570 20
+Databases 600 690 25
+Statistics 690 780 15
+ROOMS
+2
+1 Calculus 480 570 20
+1 Databases 600 690 25
+1 Statistics 690 780 15
+2 Algorithms 540 660 45
+2 Networks 660 750 30
+ENROLLMENTS
+2 75
+Algorithms 540 660 45
+Networks 660 750 30
