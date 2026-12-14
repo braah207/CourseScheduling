@@ -1,6 +1,9 @@
 # Course scheduling (COUNT / ROOMS / ENROLLMENTS)
 
-**Team:** _<full name 1>_, _<full name 2>_, _<full name 3>_
+**Team:** 
+•	בראאה אבו אחמד
+•	דאניה גאבר
+•	שפאעה סלימאן
 
 C++ project for assignment 1.1.3. One program reads a list of courses for a single day and solves three problems:
 
